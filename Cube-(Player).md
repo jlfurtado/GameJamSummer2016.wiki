@@ -1,0 +1,1 @@
+The Cube is the main character of Cube. Use the WASD keys to move, Space to jump, and the Mouse to rotate the camera.
